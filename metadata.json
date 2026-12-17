@@ -1,0 +1,6 @@
+{
+  "name": "Αναπτύγματα Στερεών",
+  "description": "Διαδραστική εκπαιδευτική εφαρμογή 3D και WebXR για αναπτύγματα γεωμετρικών στερεών για μαθητές Δημοτικού (8–12 ετών).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
