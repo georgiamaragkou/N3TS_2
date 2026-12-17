@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/N3TS_2/',
     plugins: [
       react(),
       tailwindcss(),
